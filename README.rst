@@ -17,6 +17,7 @@ of a package.
 General Availability
 --------------------
 
+
 **GA** (general availability) indicates that the client library for a
 particular service is stable, and that the code surface will not change in
 backwards-incompatible ways unless either absolutely necessary (e.g. because
